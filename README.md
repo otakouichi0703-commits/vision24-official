@@ -19,9 +19,14 @@ PDFは全体設計の基準です。その後に確定した「実態7〜8割・
 
 ## デザインの比較
 
-- 第2案：`dist/index.html`（BUDDICAのコーポレートサイトを参考にした構成）。
+- 第3案：`dist/index.html`（ハッピーな運動の空気感、理念を主役にしたファーストビュー）。
+- 第2案：`dist/v2/index.html`（BUDDICAのコーポレートサイトを参考にした構成）。
 - 第1案：`dist/v1/index.html`。画面上部のリンクで行き来できます。
 - [第2案の制作メモ・検証結果](docs/buddica-direction-v2.md)。
 - 確認用URL：https://vision24-home-first-draft.koichi0703.chatgpt.site （所有者のChatGPTログインが必要）。
 
 HTML/CSS/JavaScriptによる静的ページです。`dist` を公開ルートとして配信します。
+
+## 最新案（第3案）
+
+`dist/index.html` は、ハッピーな運動の空気感と理念を先に示す第3案です。直後から具体的なサービス情報へ切り替えます。[最新の意図](docs/happy-hero-v3.md)を参照。第2案は `dist/v2/index.html` に保持しています。
