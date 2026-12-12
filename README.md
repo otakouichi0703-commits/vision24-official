@@ -15,3 +15,13 @@ PDFは全体設計の基準です。その後に確定した「実態7〜8割・
 公式トップのファーストビューとサービス紹介から開始します。PC・スマートフォンで確認できる初稿を制作し、確定後に店舗ページ兼LP、採用、FC加盟・物件募集、メディアへ展開します。
 
 既存ドメイン vision24.jp の切替は、新サイトの完成・移行検証後に行います。
+
+
+## デザインの比較
+
+- 第2案：`dist/index.html`（BUDDICAのコーポレートサイトを参考にした構成）。
+- 第1案：`dist/v1/index.html`。画面上部のリンクで行き来できます。
+- [第2案の制作メモ・検証結果](docs/buddica-direction-v2.md)。
+- 確認用URL：https://vision24-home-first-draft.koichi0703.chatgpt.site （所有者のChatGPTログインが必要）。
+
+HTML/CSS/JavaScriptによる静的ページです。`dist` を公開ルートとして配信します。
